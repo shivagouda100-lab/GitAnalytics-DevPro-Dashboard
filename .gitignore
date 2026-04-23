@@ -1,0 +1,9 @@
+.env
+node_modules
+dist
+build
+target
+.vite
+
+.DS_Store
+*.log
